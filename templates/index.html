@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gene Expression Clustering</title>
+</head>
+<body style="background-color:black; color:white; font-family:sans-serif; text-align:center;">
+
+    <h1>Hierarchical Gene Clustering</h1>
+
+    <form method="post">
+        <button type="submit" style="padding:10px 20px; font-size:16px;">Generate Dendrogram</button>
+    </form>
+
+    {% if image_path %}
+        <h2>Result:</h2>
+        <img src="{{ image_path }}" alt="Dendrogram" style="margin-top:20px; width:90%;">
+    {% endif %}
+
+</body>
+</html>
